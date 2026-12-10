@@ -213,3 +213,5 @@ mxpm test permutations
 
 `rtest_permutations.mac` runs with `pgrp_perm_output : false` and checks
 image lists; `rtest_permutations_perm.mac` checks the `pgrp_perm` values.
+`soak/` compares the package with GAP on random groups; see
+[soak/README.md](soak/README.md).

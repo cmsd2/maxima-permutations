@@ -16,10 +16,10 @@ the like show the same entries in Maxima.
 
 ## Install
 
-The package isn't in the mxpm index yet, so install it from a checkout:
+Install it with [mxpm](https://github.com/cmsd2/maxima-mxpm):
 
 ```bash
-mxpm install --path /path/to/permutations --editable
+mxpm install permutations
 ```
 
 mxpm installs cl-permutation and its dependencies through Quicklisp
@@ -27,6 +27,13 @@ mxpm installs cl-permutation and its dependencies through Quicklisp
 
 ```maxima
 load("permutations")$
+```
+
+To work on the package, install a checkout instead, so changes take effect
+without reinstalling:
+
+```bash
+mxpm install --path /path/to/permutations --editable
 ```
 
 ## Permutations
